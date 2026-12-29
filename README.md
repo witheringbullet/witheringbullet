@@ -2,7 +2,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=witheringbullet&label=Profile%20views&color=000000&style=flat" alt="witheringbullet" /> </p>
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42b80b6b-8f74-423e-b18f-95a943512026" />
+<img width="1920" height="600" alt="image" src="https://github.com/user-attachments/assets/42b80b6b-8f74-423e-b18f-95a943512026" />
 
 
 
