@@ -6,7 +6,8 @@
 
 
 
-<img width="453" height="239" alt="Screenshot 2026-12-18 141217" src="https://github.com/user-attachments/assets/26683005-9c8a-4bd0-bd84-a75e848ab3fb" />
+
+<img width="338" height="448" alt="image" src="https://github.com/user-attachments/assets/52fda812-f1da-4f4b-896c-b2d2bdda07df" />
 
 
 
