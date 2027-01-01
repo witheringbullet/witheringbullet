@@ -7,9 +7,9 @@
 
 
 
-<img width="338" height="448" alt="image" src="https://github.com/user-attachments/assets/52fda812-f1da-4f4b-896c-b2d2bdda07df" />
 
-im not an omosun shipper this is just funny ok
+<img width="1848" height="1073" alt="Screenshot 2026-12-07 105654" src="https://github.com/user-attachments/assets/d2390637-3300-4c79-b89e-68aee77dd7bb" />
+
 
 
 
