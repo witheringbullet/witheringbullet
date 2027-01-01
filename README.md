@@ -1,16 +1,21 @@
 
 <div align="center">
-  <h1>Welcome!!</h1>
+  <h1>Welcome to White space</h1>
+  <h1>youve been living here for as long as you can remember</h1>
 </div>
 
  
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=witheringbullet&label=amazing%20people&color=6f03fc&style=flat" alt="witheringbullet" /> </p>
+
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=witheringbullet&label=succumbed%20&color=000000&style=flat" alt="witheringbullet" /> </p>
 
 
 <p align="center">
 
-<img width="500" height="372.5" alt="image" src="https://github.com/user-attachments/assets/028e18ed-ca8a-4d5b-afcd-c2098c5b2b9d" />
-not the prettiest github but i wont complain 
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/bfcd9187-a76e-4347-9e7e-147631f2bc97" />
+
+
+
+
 
 
 
