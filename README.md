@@ -15,3 +15,8 @@
 
 <img width="500" height="375" alt="latest" src="https://static.wikia.nocookie.net/omori/images/e/e6/Whitespace_intro_gif.gif/revision/latest?cb=20250915230242" />
 
+<div align="center">
+  
+[why anger godo](https://www.youtube.com/watch?v=J52BlbG88PQ) 
+
+</div>
