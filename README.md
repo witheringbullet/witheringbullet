@@ -1,15 +1,9 @@
 
-
+ # sup and welcome
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=witheringbullet&label=Profile%20views&color=000000&style=flat" alt="witheringbullet" /> </p>
 
+<img width="500" height="372.5" alt="image" src="https://github.com/user-attachments/assets/028e18ed-ca8a-4d5b-afcd-c2098c5b2b9d" />
 
-
-
-
-
-
-<img width="1848" height="1073" alt="Screenshot 2026-12-07 105654" src="https://github.com/user-attachments/assets/d2390637-3300-4c79-b89e-68aee77dd7bb" />
-# dont do it guys its a joke
 
 
 
