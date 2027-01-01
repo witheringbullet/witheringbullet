@@ -13,5 +13,5 @@
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/bfcd9187-a76e-4347-9e7e-147631f2bc97" />
 
 
-<img width="500" height="375" alt="latest" src="https://github.com/user-attachments/assets/2bfb5789-698d-474d-951c-3d3ce099b788" />
+<img width="500" height="375" alt="latest" src="https://static.wikia.nocookie.net/omori/images/e/e6/Whitespace_intro_gif.gif/revision/latest?cb=20250915230242" />
 
