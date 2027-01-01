@@ -4,7 +4,7 @@
 </div>
 
  
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=witheringbullet&label=Profile%20views&color=000000&style=flat" alt="witheringbullet" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=witheringbullet&label=amazing%20people&color=6f03fc&style=flat" alt="witheringbullet" /> </p>
 
 
 <p align="center">
