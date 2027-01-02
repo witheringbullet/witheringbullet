@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Welcome to White space</h1>
-  <h1>youve been living here for as long as you can remember</h1>
+  <h1>you have been living here for as long as you can remember</h1>
 </div>
 
  
